@@ -1,110 +1,147 @@
 ![Beril Akoğuz · Computer Engineering and Industrial Engineering](images/engineering.png)
 
-<p align="center">
-  <a href="#selected-projects"><strong>Selected projects</strong></a> &nbsp; · &nbsp;
-  <a href="#technical-skills"><strong>Technical skills</strong></a> &nbsp; · &nbsp;
-  <a href="#project-index"><strong>All 21 projects</strong></a>
-</p>
-
-I write software to explore how systems behave, from a processor executing a branch to a bus network handling rush hour. [Emre Yel](https://github.com/EmreYel141202) and I built these projects together.
+I’m **Beril Akoğuz**. I build software and use simulation to study how systems behave, from processors to public transport. [Emre Yel](https://github.com/EmreYel141202) and I developed these **21 projects** together.
 
 <p align="center">
-  <code>Python</code> <code>Java</code> <code>C++</code> <code>TypeScript</code> <code>SQL</code> <code>Arena</code> <code>NumPy</code> <code>React</code>
+  <a href="#selected-projects"><img alt="Selected projects" src="images/ui/go-projects.svg"></a>&nbsp;
+  <a href="#technical-skills"><img alt="Technical skills" src="images/ui/go-skills.svg"></a>&nbsp;
+  <a href="#more-projects"><img alt="More projects" src="images/ui/go-more.svg"></a>
 </p>
 
 ## Selected projects
 
-### [AB07 · Bus scheduling and passenger queues][ab07-transit]
-
-**How much time could one extra bus save?** We compared five service scenarios in Arena, with 30 replications each. Adding a departure at 17:05 cut the simulated mean wait at OSB from **20.16 to 13.89 minutes**.
-
-[![Change in simulated waiting time from the base schedule. The extra bus reduced the OSB wait by 6.27 minutes. Shared routes reduced the ABÜ wait by 3.37 minutes. The horizontal lines show paired 95% confidence intervals.](projects/ab07-transit/waits.svg)][ab07-transit]
-
-At ABÜ, sharing routes cut the mean wait by **3.37 minutes**, but eligible riders took **5.60 minutes longer** on average to reach the centre.
-
-[Arena models][models] · [150 simulation runs][runs] · [Paired analysis in Python][compare]
-
-### [MIPS · Instruction simulator and debugger][mips-simulator]
-
-Our Java debugger lets you step through assembly and inspect what changed in registers and memory. A test loop sums **3 + 2 + 1** in 11 steps, takes two branches, then undoes and replays the final write to `$s0`.
-
-[Debugger preview][preview] · [Execution core][core] · [Replay test][replay]
-
-### [Hanımeli · Offline invoice and inventory system][hanimeli-invoices]
-
-A receipt says **3 × SÜT 1L**. The parser has to distinguish the number of cartons from the volume printed on each one. We built a React app with an Android companion that reads Turkish receipts, matches QR codes to PDFs and records stock after review.
-
-[Document matching][matching] · [Stock calculations][ledger] · [15 automated tests][invoice-tests]
-
-### [Predictive maintenance · Heat dissipation failures][fuzzy-maintenance]
-
-We assigned a missed failure ten times the cost of a false alarm. On **2,000 validation records**, both methods caught all 30 failures. The deterministic rule raised 10 false alarms and the Mamdani fuzzy model raised 11. We left the test set untouched.
-
-[Threshold selection and validation][validation] · [Experiment design][fuzzy-maintenance]
+<table>
+  <thead>
+    <tr><th align="left" colspan="2">Project &amp; tools</th><th align="left">What we built</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/mips-simulator"><img src="images/ui/processor.svg" width="42" alt="MIPS Simulator"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/mips-simulator">MIPS Simulator</a></strong><br><sub>Java · Swing · Assembly</sub></td>
+      <td>Step through assembly, inspect registers and memory, then <strong>undo and replay</strong> individual instructions.</td>
+    </tr>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-invoices"><img src="images/ui/receipt.svg" width="42" alt="Hanımeli Invoices"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-invoices">Hanımeli Invoices</a></strong><br><sub>TypeScript · React · Android</sub></td>
+      <td>Matches QR codes to PDFs and updates stock offline. <strong>15 tests</strong> check invoice parsing and inventory rules.</td>
+    </tr>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/ab07-transit"><img src="images/ui/transit.svg" width="42" alt="AB07 Transit"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/ab07-transit">AB07 Transit</a></strong><br><sub>Arena · Python</sub></td>
+      <td>Simulates <strong>passenger queues</strong> to compare bus schedules, vehicle capacity and shared routes.</td>
+    </tr>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/fuzzy-maintenance"><img src="images/ui/maintenance.svg" width="42" alt="Predictive Maintenance"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/fuzzy-maintenance">Predictive Maintenance</a></strong><br><sub>Python · NumPy</sub></td>
+      <td>Compares fuzzy logic and a rule-based baseline for detecting cooling failures on <strong>2,000 validation records</strong>.</td>
+    </tr>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/smart-fridge-sql"><img src="images/ui/database.svg" width="42" alt="Smart Fridge"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/smart-fridge-sql">Smart Fridge</a></strong><br><sub>SQL Server · T-SQL</sub></td>
+      <td>Tracks stock, sensor readings and food waste across <strong>16 tables</strong>. Stored procedures flag expiring items.</td>
+    </tr>
+    <tr>
+      <td align="center" width="68"><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/ders-atolyesi"><img src="images/ui/assessment.svg" width="42" alt="Ders Atölyesi"></a></td>
+      <td width="207"><strong><a href="https://github.com/berilakoguz/berilakoguz/tree/main/projects/ders-atolyesi">Ders Atölyesi</a></strong><br><sub>JavaScript · Node.js</sub></td>
+      <td>Grades programming exercises. <strong>17 checks</strong> cover partial credit, pending reviews and course navigation.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Technical skills
 
-| Area | Tools and methods | Example |
-| :--- | :--- | :--- |
-| **Operations research** | Arena, discrete-event simulation, queue analysis, capacity planning | [Bus schedules][models] |
-| **Data analysis** | Python, NumPy, paired confidence intervals, cost-sensitive threshold selection, fuzzy logic | [Failure alerts][validation] |
-| **Computer architecture** | MIPS assembly, instruction encoding, control flow, register and memory snapshots | [Binary encoder][encoder] |
-| **Algorithms** | Dynamic programming, matrix-chain optimization, heap operations, runtime analysis | [17 matrix chains][matrix] |
-| **Web development** | TypeScript, JavaScript, React, Next.js, Node.js, Express, HTTP APIs | [Turkish product search][search] |
-| **Databases** | SQL Server, T-SQL, relational design, stored procedures, views, indexes, Drizzle ORM, Cloudflare D1 | [16-table inventory schema][schema] |
-| **Document processing** | Tesseract.js OCR, PDF.js, QR decoding, IndexedDB, Android integration | [Receipt parser][parser] |
-| **Application design** | Java, Swing, object-oriented design, service and repository layers, strategy pattern | [Enrollment rules][rules] |
-| **Testing** | JUnit, Node.js test runner, regression tests, boundary cases, synthetic fixtures | [17 assessment checks][assessment] |
+<p>
+  <code>Python</code> <code>Java</code> <code>C++</code> <code>TypeScript</code> <code>JavaScript</code> <code>SQL</code> <code>MIPS Assembly</code>
+</p>
 
-## Project index
+<table>
+  <thead>
+    <tr><th align="left" width="50%">Computer engineering</th><th align="left" width="50%">Industrial engineering</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p><strong>Computer architecture</strong><br>Instruction encoding, control flow, register and memory snapshots</p>
+        <p><strong>Software development</strong><br>React, Next.js, Node.js, Express, Java Swing, Android, HTTP APIs</p>
+        <p><strong>Databases</strong><br>SQL Server, T-SQL, stored procedures, views, indexes, Drizzle ORM, Cloudflare D1</p>
+        <p><strong>Testing</strong><br>JUnit, Node.js test runner, regression tests, boundary cases and synthetic data</p>
+      </td>
+      <td valign="top">
+        <p><strong>Operations research</strong><br>Arena, discrete-event simulation, queue analysis and capacity planning</p>
+        <p><strong>Data analysis and maintenance</strong><br>NumPy, paired confidence intervals, fuzzy logic and cost-sensitive threshold selection</p>
+        <p><strong>Inventory management</strong><br>Stock accounting, invoice matching, Tesseract.js OCR, PDF.js, QR decoding and IndexedDB</p>
+        <p><strong>Optimization</strong><br>Dynamic programming, matrix-chain ordering, operation counts and runtime analysis</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-**Operations and analytics**<br>
-[AB07 transit simulation][ab07-transit] · [Maintenance alerts][fuzzy-maintenance] · [Algorithm experiments][algorithm-experiments] · [PulsePlan task scheduling][pulseplan]
+<details>
+<summary><strong>Explore the code, tests and experiments</strong></summary>
 
-**Systems and databases**<br>
-[MIPS simulator][mips-simulator] · [Smart Fridge SQL][smart-fridge-sql] · [Weather Station Network][weather-stations-sql] · [Campus Registration][campus-registration]
+- **MIPS** · [Debugger preview][preview] · [Instruction encoder][encoder] · [Execution core][core] · [Replay test][replay]
+- **Invoices** · [Receipt parser][parser] · [Document matching][matching] · [Stock calculations][ledger] · [Test suite][invoice-tests]
+- **Simulation** · [Arena models][models] · [Scenario data][runs] · [Python analysis][compare]
+- **Data and algorithms** · [Maintenance rules][validation] · [Matrix chains][matrix] · [Inventory schema][schema]
+- **Applications** · [Product search][search] · [Registration rules][rules] · [Assessment tests][assessment]
 
-**Web, mobile and education**<br>
-[Hanımeli Invoices][hanimeli-invoices] · [Ders Atölyesi][ders-atolyesi] · [Alanya Petshop][alanya-petshop] · [Okuma Macerası][okuma-macerasi] · [Hanımeli Express][hanimeli-express] · [Hanımeli Careers][hanimeli-careers] · [Hanımeli Pizza][hanimeli-pizza]
+</details>
 
-**Desktop, games and prototypes**<br>
-[Swing Paint][swing-paint] · [Blackjack][blackjack-swing] · [Analog Clock][analog-clock] · [Python mini apps][python-mini-apps] · [Godot prototypes][godot-prototypes] · [Elmalı Drive][elmali-drive]
+## More projects
 
-[ab07-transit]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/ab07-transit
-[alanya-petshop]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/alanya-petshop
-[algorithm-experiments]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/algorithm-experiments
-[analog-clock]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/analog-clock
-[blackjack-swing]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/blackjack-swing
-[campus-registration]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/campus-registration
-[ders-atolyesi]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/ders-atolyesi
-[elmali-drive]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/elmali-drive
-[fuzzy-maintenance]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/fuzzy-maintenance
-[godot-prototypes]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/godot-prototypes
-[hanimeli-careers]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-careers
-[hanimeli-express]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-express
-[hanimeli-invoices]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-invoices
-[hanimeli-pizza]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-pizza
-[mips-simulator]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/mips-simulator
-[okuma-macerasi]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/okuma-macerasi
-[pulseplan]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/pulseplan
-[python-mini-apps]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/python-mini-apps
-[smart-fridge-sql]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/smart-fridge-sql
-[swing-paint]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/swing-paint
-[weather-stations-sql]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/weather-stations-sql
-[models]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/ab07-transit/models
-[runs]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/ab07-transit/data/replications.csv
-[compare]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/ab07-transit/compare.py
+### Algorithms and data systems
+
+- [Algorithm experiments][algorithm-experiments] · Matrix-chain optimization and runtime analysis across input sizes
+- [Campus Registration][campus-registration] · Prerequisites, timetable conflicts and seat capacity with 11 JUnit tests
+- [Weather Station Network][weather-stations-sql] · A 13-table SQL Server model for stations, forecasts and alerts
+- [PulsePlan][pulseplan] · Task scheduling by deadline and effort, with optional AI analysis
+
+### Web applications
+
+- [Alanya Petshop][alanya-petshop] · Conversational product search in Turkish and a shopping cart
+- [Okuma Macerası][okuma-macerasi] · Reading, arithmetic and progress tracking for young learners
+- [Hanımeli Express][hanimeli-express] · Courier dashboard prototype with delivery fees and commissions
+- [Hanımeli Careers][hanimeli-careers] · Job applications and shift preferences with Cloudflare D1
+- [Hanımeli Pizza][hanimeli-pizza] · Express endpoints for restaurant orders and reservations
+
+### Desktop and games
+
+- [Swing Paint][swing-paint] · Java2D drawing tools and PNG export
+- [Blackjack][blackjack-swing] · Configurable dealer rules, decks and scoring
+- [Analog Clock][analog-clock] · Clock geometry and rendering in Java2D
+- [Python mini apps][python-mini-apps] · Tkinter and Pygame exercises
+- [Godot prototypes][godot-prototypes] · A guessing game and quiz platformer scripts
+- [Elmalı Drive][elmali-drive] · A C++ driving prototype with offline navigation
+
 [preview]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/mips-simulator/docs/preview.png
+[encoder]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/mips-simulator/src/BinaryEncoder.java
 [core]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/mips-simulator/src/ExecutionCore.java
 [replay]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/mips-simulator/test/SimulatorTest.java
+[parser]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/hanimeli-invoices/src/parser.ts
 [matching]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/hanimeli-invoices/src/documentMatch.ts
 [ledger]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/hanimeli-invoices/src/model.ts
 [invoice-tests]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-invoices/tests
+[models]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/ab07-transit/models
+[runs]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/ab07-transit/data/replications.csv
+[compare]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/ab07-transit/compare.py
 [validation]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/fuzzy-maintenance/validate.py
-[encoder]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/mips-simulator/src/BinaryEncoder.java
 [matrix]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/algorithm-experiments/mcm_results.csv
-[search]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/alanya-petshop/lib/chatbot/AIEngine.ts
 [schema]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/smart-fridge-sql/02-schema.sql
-[parser]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/hanimeli-invoices/src/parser.ts
+[search]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/alanya-petshop/lib/chatbot/AIEngine.ts
 [rules]: https://github.com/berilakoguz/berilakoguz/blob/main/projects/campus-registration/src/com/university/service/RegistrationService.java
 [assessment]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/ders-atolyesi/scripts
+[algorithm-experiments]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/algorithm-experiments
+[campus-registration]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/campus-registration
+[weather-stations-sql]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/weather-stations-sql
+[pulseplan]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/pulseplan
+[alanya-petshop]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/alanya-petshop
+[okuma-macerasi]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/okuma-macerasi
+[hanimeli-express]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-express
+[hanimeli-careers]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-careers
+[hanimeli-pizza]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/hanimeli-pizza
+[swing-paint]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/swing-paint
+[blackjack-swing]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/blackjack-swing
+[analog-clock]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/analog-clock
+[python-mini-apps]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/python-mini-apps
+[godot-prototypes]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/godot-prototypes
+[elmali-drive]: https://github.com/berilakoguz/berilakoguz/tree/main/projects/elmali-drive

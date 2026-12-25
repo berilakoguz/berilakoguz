@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="34" viewBox="0 0 164 34" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="ink" x2="0.95" y2="1"><stop stop-color="#122d49"/><stop offset="1" stop-color="#061226"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="163" height="33" rx="17" stroke="#25445e" stroke-width="1" fill="url(#ink)"/>
+<rect x="15" y="10" width="5" height="5" rx="1" stroke="#45edf5" stroke-width="1.5" fill="none"/>
+<rect x="23" y="10" width="5" height="5" rx="1" stroke="#45edf5" stroke-width="1.5" fill="none"/>
+<rect x="15" y="18" width="5" height="5" rx="1" stroke="#45edf5" stroke-width="1.5" fill="none"/>
+<rect x="23" y="18" width="5" height="5" rx="1" stroke="#45edf5" stroke-width="1.5" fill="none"/>
+<text x="39" y="21.7" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" textLength="107" lengthAdjust="spacingAndGlyphs">Selected projects</text>
+</svg>

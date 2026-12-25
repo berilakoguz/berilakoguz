@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="34" viewBox="0 0 152 34" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="ink" x2="0.95" y2="1"><stop stop-color="#122d49"/><stop offset="1" stop-color="#061226"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="151" height="33" rx="17" stroke="#25445e" stroke-width="1" fill="url(#ink)"/>
+<path d="M18 12l-4.5 5 4.5 5m8-10 4.5 5-4.5 5m-2.6-12-3 14" stroke="#ffb364" stroke-width="1.7"/>
+<text x="39" y="21.7" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" textLength="95" lengthAdjust="spacingAndGlyphs">Technical skills</text>
+</svg>
