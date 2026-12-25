@@ -1,0 +1,15 @@
+MYSTERY COMPLEXITY EXPERIMENT
+Median execution time (ms); 9 trials per measurement
+No files are created.
+
+      n      Algorithm A      Algorithm B      Algorithm C
+    500          0.01231          0.19933          8.57865
+   1000          0.02628          0.45584         35.92433
+   2000          0.05460          1.02325        148.28065
+   4000          0.11462          2.22687        596.83240
+
+Measured growth ratios T(2n)/T(n):
+       n -> 2n      Algorithm A      Algorithm B      Algorithm C
+ 500 -> 1000          2.13449          2.28680          4.18764
+1000 -> 2000          2.07724          2.24477          4.12758
+2000 -> 4000          2.09927          2.17628          4.02502

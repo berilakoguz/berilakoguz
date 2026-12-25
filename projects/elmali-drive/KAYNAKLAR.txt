@@ -1,0 +1,57 @@
+ELMALI  |  VERİ VE İÇERİK KAYNAKLARI
+
+Yol ağı, yer adları ve OSM bina izleri
+© OpenStreetMap contributors. Open Database License 1.0 (ODbL).
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://api.openstreetmap.org/api/0.6/map?bbox=29.883,36.705,29.963,36.766
+
+Elmali.osm, kaynak haritadan projede kullanılan etiketlere indirgenmiş
+bir kesittir. osm.json, yerel metre koordinatlarına dönüştürülmüş yol ve
+alan verisidir. Streets.inl ve Routes.inl oyun için üretilen yol ve
+yönlendirme dizileridir. Bunları ve OSM’den türetilen veritabanını ODbL
+1.0 ile sunuyoruz. Windows paketinde Harita, proje paketinde SourceData
+ve Source/Elmali klasörlerine bak. Veri dönüşümü Tools/geo.py ve
+Tools/nav.py içinde tanımlıdır.
+
+Ek bina tabanları
+Microsoft Global ML Building Footprints. Türkiye, QuadKey 122101232.
+https://github.com/microsoft/GlobalMLBuildingFootprints
+Microsoft verisinin yerel kesiti ms.json dosyasındadır. Kaynak bina
+izleri CDLA-Permissive-2.0 kapsamındadır. Metni aynı klasörde bulunur.
+OSM tabanları önceliklidir. Üst üste gelen veya yol alanına çok yakın
+olan izler elenmiş ya da daraltılmıştır.
+
+Arazi
+Mapzen / Tilezen Terrain Tiles, Skadi N36E029.
+https://s3.amazonaws.com/elevation-tiles-prod/skadi/N36/N36E029.hgt.gz
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Terrain data © Mapzen. Kaynaklar arasında NASA ve USGS SRTM,
+GMTED2010 ve ETOPO1 bulunur. n36e029.npy ve Elmali_DEM_16bit.png
+oyun için ayrılmış yükseklik penceresidir. Eğimler oynanış için
+yumuşatılmıştır.
+
+Mimari ve çevre için görsel başvuru
+Elmalı Belediyesi fotoğraf galerisi
+https://elmali.bel.tr/foto-galeri
+Elmalı Kaymakamlığı, Tarihi Elmalı Evleri
+https://www.elmali.gov.tr/tarihi-elmali-evleri
+Antalya Kültür Envanteri, Ketenci Ömer Paşa Camii
+https://www.antalyakulturenvanteri.com/ketenci-omer-pasa-cami-elmali/
+T.C. Kültür ve Turizm Bakanlığı, Elmalı Müzesi
+https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AEL01
+Hanımeli Pizza için yaklaşık konum araştırması
+https://menuburada.com/hanimeli-pizza-elmali-antalya/
+https://yandex.com.tr/maps/org/hanimeli_pizza/1543372062/
+
+Tabelalar ve cepheler proje için üretildi. Referans fotoğraflar oyuna
+dahil edilmedi. Dükkân konumları ve adları işletme rehberi değildir.
+
+Oyun motoru ve araç
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+Elmalı uses Unreal® Engine. Unreal® is a trademark or registered trademark
+of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal Engine 5.7.4, Chaos Vehicles ve Epic Games Vehicle Template
+spor aracı, kontrol, kamera ve gösterge bileşenleri kullanıldı.
+https://www.unrealengine.com/eula/unreal
+Bu proje harita, araç ve motor içeriklerine ait hakları devretmez.

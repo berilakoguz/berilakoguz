@@ -1,0 +1,12 @@
+Python: 3.12.6 System: Windows-10-10.0.19045-SP0
+RECURRENCE EXPERIMENT (times in milliseconds)
+  a       n     median_ms   ratio_to_previous
+  2      64       0.02580                    
+  2     128       0.05130               1.988
+  2     256       0.11490               2.240
+  2     512       0.25070               2.182
+
+  4      64       0.60300                    
+  4     128       2.40090               3.982
+  4     256      10.53300               4.387
+  4     512      36.90330               3.504

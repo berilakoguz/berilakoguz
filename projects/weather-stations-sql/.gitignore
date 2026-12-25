@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.pfx
+*.jks
+*.keystore
+*.log
+*.jsonl
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

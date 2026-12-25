@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsePlan AI To-Do</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <main class="app-shell">
+      <section class="hero panel reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">PROJE 1</p>
+          <h1>PulsePlan</h1>
+          <p class="hero-text">
+            Görevlerini yaz, uygulama onları otomatik olarak önceliklendirsin,
+            kategoriye ayırsın ve güne uygun küçük bir plan çıkarsın.
+          </p>
+          <div class="hero-actions">
+            <button id="load-demo" class="secondary-btn" type="button">
+              Demo görevler yükle
+            </button>
+            <button id="clear-all" class="ghost-btn" type="button">
+              Tümünü temizle
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-insight">
+          <div class="mode-stack">
+            <span id="mode-pill" class="mode-pill mode-pending">Baglanti kontrolu</span>
+            <p id="mode-detail" class="mode-detail">
+              OpenAI baglantisi kontrol ediliyor.
+            </p>
+          </div>
+          <p class="insight-label">AI Ozeti</p>
+          <p id="ai-summary" class="insight-text">
+            Henüz görev yok. İlk görevi eklediğinde odak alanlarını burada
+            göreceksin.
+          </p>
+        </div>
+      </section>
+
+      <section class="workspace-grid">
+        <section class="panel composer reveal">
+          <div class="section-heading">
+            <p class="eyebrow">GÖREV GİRİŞİ</p>
+            <h2>Yeni görev ekle</h2>
+          </div>
+
+          <form id="task-form" class="task-form">
+            <label class="field">
+              <span>Görev başlığı</span>
+              <input
+                id="title"
+                name="title"
+                type="text"
+                placeholder="Örn. Sunum slaytlarını tamamla"
+                maxlength="90"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>Notlar</span>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="4"
+                placeholder="Bağlam, teslim detayı veya kısa açıklama..."
+                maxlength="240"
+              ></textarea>
+            </label>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Son tarih</span>
+                <input id="dueDate" name="dueDate" type="date" />
+              </label>
+
+              <label class="field">
+                <span>Efor</span>
+                <select id="effort" name="effort">
+                  <option value="small">Kısa</option>
+                  <option value="medium" selected>Orta</option>
+                  <option value="large">Yoğun</option>
+                </select>
+              </label>
+            </div>
+
+            <button id="submit-button" class="primary-btn" type="submit">
+              <span id="submit-label">Gorevi analiz et</span>
+            </button>
+            <p id="submit-hint" class="submit-hint">
+              OpenAI sunucusu hazirsa gercek AI analizi kullanilir; degilse yerel
+              yedek motor devreye girer.
+            </p>
+          </form>
+        </section>
+
+        <section class="panel overview reveal">
+          <div class="section-heading">
+            <p class="eyebrow">ANLIK DURUM</p>
+            <h2>Akıllı pano</h2>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card accent-amber">
+              <span>Bugünün odağı</span>
+              <strong id="focus-category">Henüz belli değil</strong>
+              <small id="focus-caption">Görev eklendiğinde güncellenecek</small>
+            </article>
+
+            <article class="stat-card accent-blue">
+              <span>İlk hareket</span>
+              <strong id="next-action">Görev ekleyin</strong>
+              <small id="next-caption">AI ilk adımı burada önerecek</small>
+            </article>
+
+            <article class="stat-card accent-coral">
+              <span>Yük dengesi</span>
+              <strong id="load-balance">0 aktif görev</strong>
+              <small id="load-caption">Plan üretmek için hazır</small>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="panel reveal">
+        <div class="section-heading">
+          <p class="eyebrow">AKILLI LİSTE</p>
+          <h2>Önceliklendirilmiş görevler</h2>
+        </div>
+        <div id="task-list" class="task-list"></div>
+      </section>
+
+      <section class="planner-grid">
+        <section class="panel reveal">
+          <div class="section-heading">
+            <p class="eyebrow">GÜN PLANI</p>
+            <h2>Basit öneri akışı</h2>
+          </div>
+          <div id="plan-board" class="plan-board"></div>
+        </section>
+
+        <section class="panel reveal">
+          <div class="section-heading">
+            <p class="eyebrow">SİNYALLER</p>
+            <h2>AI neden böyle sıraladı?</h2>
+          </div>
+          <ul id="signal-list" class="signal-list"></ul>
+        </section>
+      </section>
+    </main>
+
+    <template id="task-card-template">
+      <article class="task-card">
+        <div class="task-card-top">
+          <div>
+            <div class="badge-row">
+              <span class="priority-badge"></span>
+              <span class="category-badge"></span>
+            </div>
+            <h3 class="task-title"></h3>
+          </div>
+          <span class="score-pill"></span>
+        </div>
+
+        <p class="task-notes"></p>
+
+        <div class="meta-row">
+          <span class="due-copy"></span>
+          <span class="effort-copy"></span>
+          <span class="source-copy"></span>
+        </div>
+
+        <div class="ai-box">
+          <strong>AI ilk adım</strong>
+          <p class="first-step"></p>
+        </div>
+
+        <div class="reason-list"></div>
+
+        <div class="task-actions">
+          <button class="ghost-btn mark-done" type="button">Tamamlandı</button>
+          <button class="ghost-btn danger-btn delete-task" type="button">
+            Sil
+          </button>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

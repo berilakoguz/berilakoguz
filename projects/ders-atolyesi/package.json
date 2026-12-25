@@ -1,0 +1,6 @@
+{
+  "name": "ders-atolyesi",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test scripts/*.mjs" }
+}
