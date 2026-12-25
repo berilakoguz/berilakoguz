@@ -4,7 +4,7 @@
 
 An Unreal Engine C++ driving prototype with Python map processing, offline routing and a road connectivity validator for Elmalı, Türkiye.
 
-[View the route highlighted in the portfolio](../../images/elmali-route.png) · The path follows 190 segments from the Topdağ area to the hospital.
+[View the route map](../../images/elmali-route.png) · The path follows 190 segments from the Topdağ area to the hospital.
 
 ## Check the road graph without Unreal Engine
 

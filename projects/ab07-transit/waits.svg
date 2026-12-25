@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 325" width="1000" height="325" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">AB07 · Change in simulated mean wait at two stops</title>
+  <desc id="desc">Minutes relative to the base service. Each interval uses 30 paired runs. Extra bus at 17:05. OSB -6.27 with interval -6.82 to -5.71. ABÜ -0.74 with interval -1.32 to -0.17. Higher capacity. OSB -3.20 with interval -3.60 to -2.81. ABÜ -0.39 with interval -0.89 to +0.11. Shared routes. OSB +0.00 with interval +0.00 to +0.00. ABÜ -3.37 with interval -3.79 to -2.94. Fixed intervals. OSB +0.49 with interval -0.60 to +1.58. ABÜ +1.15 with interval +0.52 to +1.78.</desc>
+  <rect width="1000" height="325" rx="20" fill="#071427" />
+  <text x="28" y="43" fill="#ecf5ff" font-size="26" font-weight="700" text-anchor="start">Mean wait change (min)</text>
+  <text x="394" y="42" fill="#aac4dc" font-size="20" font-weight="400" text-anchor="start">95% confidence intervals</text>
+  <circle cx="800" cy="35" r="6" fill="#38e5ef" />
+  <text x="815" y="43" fill="#38e5ef" font-size="22" font-weight="700" text-anchor="start">OSB</text>
+  <path d="M905 28l7 7 -7 7 -7 -7z" fill="#ffb365" />
+  <text x="920" y="43" fill="#ffb365" font-size="22" font-weight="700" text-anchor="start">ABÜ</text>
+  <path d="M28 63H972" stroke="#23354c" />
+  <path d="M28 117H972" stroke="#23354c" />
+  <path d="M28 171H972" stroke="#23354c" />
+  <path d="M28 225H972" stroke="#23354c" />
+  <path d="M28 279H972" stroke="#23354c" />
+  <path d="M286 63V279" stroke="#23354c" stroke-width="1" />
+  <text x="286" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">−8</text>
+  <path d="M380 63V279" stroke="#23354c" stroke-width="1" />
+  <text x="380" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">−6</text>
+  <path d="M474 63V279" stroke="#23354c" stroke-width="1" />
+  <text x="474" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">−4</text>
+  <path d="M568 63V279" stroke="#23354c" stroke-width="1" />
+  <text x="568" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">−2</text>
+  <path d="M662 63V279" stroke="#94afc8" stroke-width="2" />
+  <text x="662" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">0</text>
+  <path d="M756 63V279" stroke="#23354c" stroke-width="1" />
+  <text x="756" y="306" fill="#bad0e5" font-size="19" font-weight="400" text-anchor="middle">+2</text>
+  <text x="28" y="98" fill="#ecf5ff" font-size="22" font-weight="400" text-anchor="start">Extra bus at 17:05</text>
+  <path d="M341.29 81H393.45 M341.29 76v10 M393.45 76v10" stroke="#38e5ef" stroke-width="3" stroke-linecap="round" />
+  <circle cx="367.37" cy="81" r="6" fill="#38e5ef" />
+  <text x="862" y="98" fill="#38e5ef" font-size="23" font-weight="700" text-anchor="end">−6.27</text>
+  <path d="M600.1 99H653.97 M600.1 94v10 M653.97 94v10" stroke="#ffb365" stroke-width="3" stroke-linecap="round" />
+  <path d="M627.03 92l7 7 -7 7 -7 -7z" fill="#ffb365" />
+  <text x="967" y="98" fill="#ffb365" font-size="23" font-weight="700" text-anchor="end">−0.74</text>
+  <text x="28" y="152" fill="#ecf5ff" font-size="22" font-weight="400" text-anchor="start">Higher capacity</text>
+  <path d="M492.98 135H529.9 M492.98 130v10 M529.9 130v10" stroke="#38e5ef" stroke-width="3" stroke-linecap="round" />
+  <circle cx="511.44" cy="135" r="6" fill="#38e5ef" />
+  <text x="862" y="152" fill="#38e5ef" font-size="23" font-weight="700" text-anchor="end">−3.20</text>
+  <path d="M620.12 153H667.33 M620.12 148v10 M667.33 148v10" stroke="#ffb365" stroke-width="3" stroke-linecap="round" />
+  <path d="M643.72 146l7 7 -7 7 -7 -7z" fill="#ffb365" />
+  <text x="967" y="152" fill="#ffb365" font-size="23" font-weight="700" text-anchor="end">−0.39</text>
+  <text x="28" y="206" fill="#ecf5ff" font-size="22" font-weight="400" text-anchor="start">Shared routes</text>
+  <path d="M662.0 189H662.0 M662.0 184v10 M662.0 184v10" stroke="#38e5ef" stroke-width="3" stroke-linecap="round" />
+  <circle cx="662.0" cy="189" r="6" fill="#38e5ef" />
+  <text x="862" y="206" fill="#38e5ef" font-size="23" font-weight="700" text-anchor="end">0.00</text>
+  <path d="M483.78 207H523.84 M483.78 202v10 M523.84 202v10" stroke="#ffb365" stroke-width="3" stroke-linecap="round" />
+  <path d="M503.81 200l7 7 -7 7 -7 -7z" fill="#ffb365" />
+  <text x="967" y="206" fill="#ffb365" font-size="23" font-weight="700" text-anchor="end">−3.37</text>
+  <text x="28" y="260" fill="#ecf5ff" font-size="22" font-weight="400" text-anchor="start">Fixed intervals</text>
+  <path d="M633.87 243H736.39 M633.87 238v10 M736.39 238v10" stroke="#38e5ef" stroke-width="3" stroke-linecap="round" />
+  <circle cx="685.13" cy="243" r="6" fill="#38e5ef" />
+  <text x="862" y="260" fill="#38e5ef" font-size="23" font-weight="700" text-anchor="end">+0.49</text>
+  <path d="M686.58 261H745.53 M686.58 256v10 M745.53 256v10" stroke="#ffb365" stroke-width="3" stroke-linecap="round" />
+  <path d="M716.06 254l7 7 -7 7 -7 -7z" fill="#ffb365" />
+  <text x="967" y="260" fill="#ffb365" font-size="23" font-weight="700" text-anchor="end">+1.15</text>
+</svg>
